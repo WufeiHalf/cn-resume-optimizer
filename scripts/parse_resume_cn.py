@@ -213,7 +213,7 @@ def main(argv: list[str]) -> int:
         "projects": projects,
         "education": education,
         "meta": {
-            "parser": "china-resume-optimizer/scripts/parse_resume_cn.py",
+            "parser": "cn-resume-optimizer/scripts/parse_resume_cn.py",
             "version": "0.1.0",
         },
     }

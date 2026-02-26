@@ -155,7 +155,7 @@ def main(argv: list[str]) -> int:
         "keywords": keywords,
         "raw": text.strip(),
         "meta": {
-            "extractor": "china-resume-optimizer/scripts/parse_jd_cn.py",
+            "extractor": "cn-resume-optimizer/scripts/parse_jd_cn.py",
             "version": "0.1.0",
         },
     }

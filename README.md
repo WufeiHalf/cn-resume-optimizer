@@ -1,4 +1,4 @@
-# China Resume Optimizer (OpenClaw Skill)
+# cn-resume-optimizer (OpenClaw Skill)
 
 面向**中国职场（技术岗）** 的简历优化 Skill：本地优先（不外发简历）、可审计、可扩展。
 
@@ -12,14 +12,14 @@
 
 ### 方式 A：拖入 OpenClaw skills 目录（推荐）
 
-把整个文件夹 `china-resume-optimizer-public/` 复制为：
+把整个文件夹 `cn-resume-optimizer/` 复制为：
 
 ```bash
 # 1) 你的 OpenClaw skills 目录（通常是 ~/.openclaw/skills）
 mkdir -p ~/.openclaw/skills
 
 # 2) 拷贝进去（把目录名改成你希望的 slug）
-cp -a ./china-resume-optimizer-public ~/.openclaw/skills/china-resume-optimizer
+cp -a ./cn-resume-optimizer ~/.openclaw/skills/cn-resume-optimizer
 ```
 
 随后在 OpenClaw 中通过该 skill 的脚本运行（见下方“快速开始”）。
@@ -27,6 +27,8 @@ cp -a ./china-resume-optimizer-public ~/.openclaw/skills/china-resume-optimizer
 ### 方式 B：作为普通脚本工具使用
 
 你也可以不依赖 OpenClaw，直接运行 `scripts/` 下的脚本完成提取/解析/导出。
+
+> 仓库名建议：`cn-resume-optimizer`（与 skill slug 同名，便于安装与定位）。
 
 ---
 
