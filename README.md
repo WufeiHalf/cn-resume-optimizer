@@ -1,6 +1,6 @@
 # China Resume Optimizer (OpenClaw Skill)
 
-面向**中国职场（技术岗）**的简历优化 Skill：本地优先（不外发简历）、可审计、可扩展。
+面向**中国职场（技术岗）** 的简历优化 Skill：本地优先（不外发简历）、可审计、可扩展。
 
 核心链路：**PDF → 文本 → 简历结构化 / JD 结构化 → Rubric 评估 → 输出优化稿（Markdown）+ 报告**，并可选导出 PDF。
 
